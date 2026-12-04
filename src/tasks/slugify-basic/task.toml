@@ -1,0 +1,12 @@
+[metadata]
+category = "coding"
+difficulty = "easy"
+
+[environment]
+workdir = "/app"
+network_mode = "no-network"
+
+[environment.healthcheck]
+command = "cd /app && bash /task_env/setup.sh"
+timeout_sec = 120.0
+retries = 1
